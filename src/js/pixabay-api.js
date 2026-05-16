@@ -13,7 +13,7 @@ export async function getImagesByQuery(query, page) {
       safesearch: true,
       page: page,
       per_page: 15,
-    },
+    }, 
   });
   
   return response.data;
