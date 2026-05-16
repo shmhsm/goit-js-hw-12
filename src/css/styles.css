@@ -17,91 +17,47 @@
 @import url('./back-link.css');
 @import url('./footer.css');
 
+/* ... твої стилі форми та галереї з ДЗ-11 ... */
+
 /* ==========================================================================
-   Добавленные стили для домашнего задания №11 (Поиск изображений)
+   Додані стилі для домашнього завдання №12 (Пагінація та Load More)
    ========================================================================== */
 
-.form {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 24px;
-  margin-bottom: 24px;
+/* Клас для приховування елементів (вимога ТЗ) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }
 
-.form input {
-  padding: 8px 16px;
+/* Стилізація кнопки Load more */
+.load-more-btn {
+  display: block;
+  margin: 32px auto;
+  padding: 10px 24px;
   font-size: 16px;
-  border: 1px solid #808080;
-  border-radius: 4px;
-  outline: none;
-  width: 280px;
-}
-
-.form input:focus {
-  border-color: #4e75ff;
-}
-
-.form button {
-  padding: 8px 20px;
-  font-size: 16px;
-  background-color: #4e75ff;
+  font-weight: 500;
   color: #fff;
+  background-color: #4e75ff;
   border: none;
   border-radius: 4px;
   cursor: pointer;
-  font-weight: 500;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.form button:hover {
+.load-more-btn:hover,
+.load-more-btn:focus {
   background-color: #6885ff;
 }
 
-.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  list-style: none;
-  padding: 0;
-  margin: 0 auto;
-}
-
-.gallery-item {
-  width: calc((100% - 48px) / 3);
-  border: 1px solid #808080;
-  border-radius: 4px;
-  overflow: hidden;
-  background-color: #fff;
-}
-
-.gallery-image {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.25s ease;
-}
-
-.gallery-link:hover .gallery-image {
-  transform: scale(1.03);
-}
-
-.gallery-info {
-  display: flex;
-  justify-content: space-around;
-  padding: 8px 4px;
-  border-top: 1px solid #efefef;
-}
-
-.info-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  font-size: 12px;
-  color: #2e2f42;
-}
-
-.info-item b {
-  font-weight: 600;
-  margin-bottom: 2px;
+/* Центрування лоадера під галереєю */
+#loader {
+  margin: 20px auto;
 }
